@@ -1,7 +1,4 @@
-# ATT-x86-assembly-ISA-format
-
-AT\&T 汇编针对x86指令集格式
-
+# AT\&T 汇编针对x86指令集格式
 ​
 目前很多开源基于 x86 处理器环境的 C/C++，Objective-C/C++ 编译器所带的汇编器使用 AT&T 语法格式。AT\&T 汇编针对 x86 指令集与其它处理器（比如 ARM、Blackfin 等）有所不同，它与 Intel 自定义的汇编格式有比较大的偏差。GCC 的汇编器能支持 Intel 语法特性，可以在汇编文件头部声明：**`.intel_syntax  noprefix`**，默认情况下用的是 AT&T 语法规则，即：**`.att_syntax`**。
 

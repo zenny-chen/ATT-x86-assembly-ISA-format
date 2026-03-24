@@ -72,7 +72,7 @@ sub eax, [ebx + ecx * 4h - 20h]
 subl    -0x20(%ebx, %ecx, 0x4), %eax
 ```
 
-上面表示缩放因子以及偏移量的立即数前不需要加$符号。
+上面表示缩放因子以及偏移量的立即数前不需要加 **`$`** 符号。
 
 这个可以总结为：Intel的寻址方式若表示为
 
@@ -86,6 +86,7 @@ subl    -0x20(%ebx, %ecx, 0x4), %eax
 
 在 Intel 指令表示中，如果是带符号扩展的 **`MOV`** 指令是用 **`movsx`** 表示，而在 AT\&T 中用 **`movs`**；而 Intel 中零扩展 **`MOV`** 指令是 **`movzx`**，而在 AT\&T 中是用 **`movz`** 表示，比如：
 
+```nasm
 // Intel
 movzx    rax, byte ptr [rsi + 3]
 
